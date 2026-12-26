@@ -8,6 +8,8 @@ const nextConfig: NextConfig = {
     return [
       { source: "/demo/soussansbarber", destination: "/demo/soussansbarber.html" },
       { source: "/demo/totallook", destination: "/demo/totallook.html" },
+      // Company demos are folders in public/demo/*, copied in from the company-demos repo.
+      { source: "/demo/:slug", destination: "/demo/:slug/index.html" },
     ];
   },
   // The nail salon demo was renamed from the wrong "MP Nails" to "Fancy Nails".
